@@ -171,15 +171,15 @@
 const S1S2_VERSION = "0.3.0";
 const ORT_VERSION = "1.32.0-dev.20261110-53934832d";
 const TJS_VERSION = "4.3.1";           // só o tokenizador
-const HUB_REPO = "eduardoworrel/Visual-Jev-4B-ONNX-S1S2";
-const HUB_COMMIT = "4e63cd761843e2d7cff49dc222823a7abcfd7f5f";   // commit do Hub com o manifest; os pesos estão presos pelo manifest (40 hex)
+const HUB_REPO = "eduardoworrel/Visual-Jev-4B-ONNX-S1S2-WebGPU";
+const HUB_COMMIT = "c8eb207b982510e0bcad6dc3b9f5f3cbe6c1173a";   // commit do Hub com o manifest; os pesos estão presos pelo manifest (40 hex)
 const MODEL_GB = 4.05;                  // tamanho do pacote
 const EXPECTED_BYTES = 327591768 + 667229184 + 1123413 + 2033844224 + 231243776;   // arquivos baixados inteiros (o resto vem em leituras parciais)
 
 const MEDIA_URL = `https://cdn.jsdelivr.net/npm/@s1s2/web@${S1S2_VERSION}/dist/media.js`;
 const ORT_BASE = `https://cdn.jsdelivr.net/npm/onnxruntime-web@${ORT_VERSION}/dist/`;
 const TJS_URL = `https://cdn.jsdelivr.net/npm/@huggingface/transformers@${TJS_VERSION}/dist/transformers.web.js`;
-const MANIFEST_URL = `https://huggingface.co/${HUB_REPO}/resolve/${HUB_COMMIT}/experimental-fp16/manifest.json`;
+const MANIFEST_URL = `https://huggingface.co/${HUB_REPO}/resolve/${HUB_COMMIT}/manifest.json`;
 const HUB_PREFIX = `https://huggingface.co/${HUB_REPO}/resolve/`;
 const MAX_SIDE = 1024;                 // imagens maiores são reduzidas antes de ir ao modelo (ele usa no máximo ~200 mil pixels)
 const MAX_OPTIONS = 6, MIN_OPTIONS = 2;
